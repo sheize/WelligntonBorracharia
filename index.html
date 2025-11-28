@@ -1,0 +1,109 @@
+<!-- index.html – Página principal da Borracharia Wellington -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="assets/logo icon.png">
+    <title>Borracharia Wellington</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body onload="initPage('home')">
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.jpg" alt="Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="pneus.html">Pneus</a></li>
+                    <li><a href="Servicos.html">Serviços</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero / Destaque -->
+    <section class="hero">
+        <div class="hero-carousel">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=600&fit=crop" alt="Banner 1">
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=1200&h=600&fit=crop" alt="Banner 2">
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1200&h=600&fit=crop" alt="Banner 3">
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1>Promoções imperdíveis em pneus e serviços!</h1>
+            <p>Qualidade, segurança e atendimento ágil.</p>
+        </div>
+        <div class="carousel-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <div class="promo-slider">
+        <div class="promo-slide ativo">🚗 Parcelamos em até 3x sem juros!</div>
+        <div class="promo-slide">🏍️ Pneus de moto com até 6% off pagamento via pix!</div>
+        <div class="promo-slide">🛞 Garantia de fábrica de 1 ano nos remold!</div>
+    </div>
+
+
+    <!-- Barra de pesquisa -->
+    <div class="container search-bar">
+        <input type="text" id="busca" placeholder="Pesquisar produto ou serviço…" />
+    </div>
+
+
+
+    <!-- Vitrine de mais vendidos -->
+    <section class="container">
+        <h2 class="section-title">Destaque</h2>
+        <div id="cards-container" class="cards"></div>
+    </section>
+
+    <!-- Faixa de benefícios -->
+    <div class="banner-faixa">
+        <div>Serviço Seguro</div>
+        <div>Qualidade Garantida</div>
+        <div>Atendimento Rápido</div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Contato: (18) 98814‑5567 <a href="https://g.co/kgs/6Krg963"> Rua José Moroso Neto , 720 – Birigui/SP</a></p>
+        <p>CNPJ: 33.704.027/0001‑14</p>
+        <p>Desenvolvido por <a href="">Sheize</a> – Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="">
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                    <div id="modalPrice" class="price"></div>
+                    <button id="whatsappBtn" class="whatsapp-btn">📱 Pedir no WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
